@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/duyplus2022/baccarat-rouge-home-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
-[![entries](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/duyplus2022/baccarat-rouge-home-recipe/entries.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/duyplus2022/baccarat-rouge-home-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
 A Make.fun bounty entry: a DIY home recipe for a Baccarat Rouge 540-inspired
 eau de parfum — a 10 ml spray at 20% concentrate, built on an ambroxan and
